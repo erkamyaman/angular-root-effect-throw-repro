@@ -2,6 +2,9 @@
 
 Reproduction for a bug in Angular 22.2.1: when a root effect throws, the root effects registered after it stop running for good, and the view is not refreshed in that tick.
 
+> [!IMPORTANT]
+> **No crypto token.** This project has no coin or token, and never will. Any token using its name or mine (for example on pump.fun) is not mine: I did not create it, I don't endorse it, and I take no money from it. Don't buy it.
+
 ## Run it
 
 ```bash
